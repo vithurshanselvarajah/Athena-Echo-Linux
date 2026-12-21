@@ -14,11 +14,11 @@ OUT=${OUT:-$WORK/out}
 
 JOBS=${JOBS:-$(nproc)}
 
-KVER=6.18.62
+KVER=6.18.70
 
 KURL=https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-$KVER.tar.xz
 
-KSHA256=490a7aedf1b355c565d3a6c05333ccccb5da82064eca46b590448a7099d7d651
+KSHA256=92226180b2aebb92a50e71842f84d94d032ac5bbca38adbb9fd975ddeba4c31c
 
 FW_TAG=20260916
 
